@@ -1,5 +1,5 @@
 {
- "run_at_kst": "2026-12-01T06:31:37+09:00",
+ "run_at_kst": "2026-12-02T06:31:39+09:00",
  "by_div_cls": {
   "0": {
    "msg": "정상처리 되었습니다.",
@@ -7,101 +7,101 @@
     {
      "bcdt_code": "Y0101",
      "hts_kor_isnm": "국고채 3년",
-     "bond_mnrt_prpr": "3.6740",
+     "bond_mnrt_prpr": "3.6930",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0290",
-     "prdy_ctrt": "0.80",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "prdy_ctrt": "0.52",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0102",
      "hts_kor_isnm": "회사채 무보증 3년AA-",
-     "bond_mnrt_prpr": "4.3340",
+     "bond_mnrt_prpr": "4.3540",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0220",
-     "prdy_ctrt": "0.51",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "prdy_ctrt": "0.46",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0103",
      "hts_kor_isnm": "회사채 3년 BBB-",
-     "bond_mnrt_prpr": "10.1710",
+     "bond_mnrt_prpr": "10.1880",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0240",
-     "prdy_ctrt": "0.24",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "prdy_ctrt": "0.17",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0104",
      "hts_kor_isnm": "국고채 1년",
-     "bond_mnrt_prpr": "3.6850",
+     "bond_mnrt_prpr": "3.6950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0120",
-     "prdy_ctrt": "0.33",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0105",
      "hts_kor_isnm": "국고채 5년",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7360",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0330",
-     "prdy_ctrt": "0.89",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0106",
      "hts_kor_isnm": "국고채 10년",
-     "bond_mnrt_prpr": "3.8410",
+     "bond_mnrt_prpr": "3.8600",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0380",
-     "prdy_ctrt": "1.00",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "prdy_ctrt": "0.49",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0107",
      "hts_kor_isnm": "국민주택1종 (5년)",
-     "bond_mnrt_prpr": "3.9420",
+     "bond_mnrt_prpr": "3.9560",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0260",
-     "prdy_ctrt": "0.66",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "prdy_ctrt": "0.36",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0108",
      "hts_kor_isnm": "한전채(3년)",
-     "bond_mnrt_prpr": "4.0700",
+     "bond_mnrt_prpr": "4.0850",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "prdy_ctrt": "0.49",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0150",
+     "prdy_ctrt": "0.37",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0109",
      "hts_kor_isnm": "통안증권(364일)",
-     "bond_mnrt_prpr": "3.6410",
+     "bond_mnrt_prpr": "3.6580",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0160",
-     "prdy_ctrt": "0.44",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "prdy_ctrt": "0.47",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0110",
      "hts_kor_isnm": "통안증권(2년)",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7400",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0210",
-     "prdy_ctrt": "0.57",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "prdy_ctrt": "0.38",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0111",
      "hts_kor_isnm": "산금채(1년)",
-     "bond_mnrt_prpr": "3.8990",
+     "bond_mnrt_prpr": "3.9150",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0160",
+     "prdy_ctrt": "0.41",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0112",
@@ -110,171 +110,171 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0113",
      "hts_kor_isnm": "C P (91일)",
-     "bond_mnrt_prpr": "3.8800",
+     "bond_mnrt_prpr": "3.8900",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0100",
      "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0114",
      "hts_kor_isnm": "콜 (1일)",
-     "bond_mnrt_prpr": "3.3050",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0150",
-     "prdy_ctrt": "-0.45",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "3.3400",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0350",
+     "prdy_ctrt": "1.06",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0115",
      "hts_kor_isnm": "종합채권지수",
-     "bond_mnrt_prpr": "101.0000",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0800",
-     "prdy_ctrt": "-0.08",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "101.0200",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "prdy_ctrt": "0.02",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0116",
      "hts_kor_isnm": "국고채 20년",
-     "bond_mnrt_prpr": "3.9390",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0100",
-     "prdy_ctrt": "-0.25",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prpr": "3.9460",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0070",
+     "prdy_ctrt": "0.18",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0117",
      "hts_kor_isnm": "국고채 30년",
-     "bond_mnrt_prpr": "3.8870",
+     "bond_mnrt_prpr": "3.8950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0010",
-     "prdy_ctrt": "0.03",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0080",
+     "prdy_ctrt": "0.21",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0198",
      "hts_kor_isnm": "Call 지수",
-     "bond_mnrt_prpr": "205.4914",
+     "bond_mnrt_prpr": "205.5103",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0190",
+     "bond_mnrt_prdy_vrss": "0.0189",
      "prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0199",
      "hts_kor_isnm": "CD AAA 3개월(13주)",
-     "bond_mnrt_prpr": "220.0900",
+     "bond_mnrt_prpr": "220.1104",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0204",
      "prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     }
    ],
    "output2": [
     {
      "bcdt_code": "Y0101",
      "hts_kor_isnm": "국고채 3년",
-     "bond_mnrt_prpr": "3.6740",
+     "bond_mnrt_prpr": "3.6930",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0290",
-     "bstp_nmix_prdy_ctrt": "0.80",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "bstp_nmix_prdy_ctrt": "0.52",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0102",
      "hts_kor_isnm": "회사채 무보증 3년AA-",
-     "bond_mnrt_prpr": "4.3340",
+     "bond_mnrt_prpr": "4.3540",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0220",
-     "bstp_nmix_prdy_ctrt": "0.51",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "bstp_nmix_prdy_ctrt": "0.46",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0103",
      "hts_kor_isnm": "회사채 3년 BBB-",
-     "bond_mnrt_prpr": "10.1710",
+     "bond_mnrt_prpr": "10.1880",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0240",
-     "bstp_nmix_prdy_ctrt": "0.24",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "bstp_nmix_prdy_ctrt": "0.17",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0104",
      "hts_kor_isnm": "국고채 1년",
-     "bond_mnrt_prpr": "3.6850",
+     "bond_mnrt_prpr": "3.6950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0120",
-     "bstp_nmix_prdy_ctrt": "0.33",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "bstp_nmix_prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0105",
      "hts_kor_isnm": "국고채 5년",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7360",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0330",
-     "bstp_nmix_prdy_ctrt": "0.89",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "bstp_nmix_prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0106",
      "hts_kor_isnm": "국고채 10년",
-     "bond_mnrt_prpr": "3.8410",
+     "bond_mnrt_prpr": "3.8600",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0380",
-     "bstp_nmix_prdy_ctrt": "1.00",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "bstp_nmix_prdy_ctrt": "0.49",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0107",
      "hts_kor_isnm": "국민주택1종 (5년)",
-     "bond_mnrt_prpr": "3.9420",
+     "bond_mnrt_prpr": "3.9560",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0260",
-     "bstp_nmix_prdy_ctrt": "0.66",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "bstp_nmix_prdy_ctrt": "0.36",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0108",
      "hts_kor_isnm": "한전채(3년)",
-     "bond_mnrt_prpr": "4.0700",
+     "bond_mnrt_prpr": "4.0850",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "bstp_nmix_prdy_ctrt": "0.49",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0150",
+     "bstp_nmix_prdy_ctrt": "0.37",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0109",
      "hts_kor_isnm": "통안증권(364일)",
-     "bond_mnrt_prpr": "3.6410",
+     "bond_mnrt_prpr": "3.6580",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0160",
-     "bstp_nmix_prdy_ctrt": "0.44",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "bstp_nmix_prdy_ctrt": "0.47",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0110",
      "hts_kor_isnm": "통안증권(2년)",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7400",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0210",
-     "bstp_nmix_prdy_ctrt": "0.57",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "bstp_nmix_prdy_ctrt": "0.38",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0111",
      "hts_kor_isnm": "산금채(1년)",
-     "bond_mnrt_prpr": "3.8990",
+     "bond_mnrt_prpr": "3.9150",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "bstp_nmix_prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0160",
+     "bstp_nmix_prdy_ctrt": "0.41",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0112",
@@ -283,70 +283,70 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "bstp_nmix_prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0113",
      "hts_kor_isnm": "C P (91일)",
-     "bond_mnrt_prpr": "3.8800",
+     "bond_mnrt_prpr": "3.8900",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0100",
      "bstp_nmix_prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0114",
      "hts_kor_isnm": "콜 (1일)",
-     "bond_mnrt_prpr": "3.3050",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0150",
-     "bstp_nmix_prdy_ctrt": "-0.45",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "3.3400",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0350",
+     "bstp_nmix_prdy_ctrt": "1.06",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0115",
      "hts_kor_isnm": "종합채권지수",
-     "bond_mnrt_prpr": "101.0000",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0800",
-     "bstp_nmix_prdy_ctrt": "-0.08",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "101.0200",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "bstp_nmix_prdy_ctrt": "0.02",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0116",
      "hts_kor_isnm": "국고채 20년",
-     "bond_mnrt_prpr": "3.9390",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0100",
-     "bstp_nmix_prdy_ctrt": "-0.25",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prpr": "3.9460",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0070",
+     "bstp_nmix_prdy_ctrt": "0.18",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0117",
      "hts_kor_isnm": "국고채 30년",
-     "bond_mnrt_prpr": "3.8870",
+     "bond_mnrt_prpr": "3.8950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0010",
-     "bstp_nmix_prdy_ctrt": "0.03",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0080",
+     "bstp_nmix_prdy_ctrt": "0.21",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0198",
      "hts_kor_isnm": "Call 지수",
-     "bond_mnrt_prpr": "205.4914",
+     "bond_mnrt_prpr": "205.5103",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0190",
+     "bond_mnrt_prdy_vrss": "0.0189",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0199",
      "hts_kor_isnm": "CD AAA 3개월(13주)",
-     "bond_mnrt_prpr": "220.0900",
+     "bond_mnrt_prpr": "220.1104",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0204",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     }
    ]
   },
@@ -387,7 +387,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0205",
@@ -396,7 +396,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0206",
@@ -405,16 +405,16 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0207",
      "hts_kor_isnm": "일본 10년 국채수익률",
-     "bond_mnrt_prpr": "2.7090",
+     "bond_mnrt_prpr": "2.7100",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0050",
-     "prdy_ctrt": "0.18",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prdy_vrss": "0.0010",
+     "prdy_ctrt": "0.04",
+     "stck_bsop_date": "20261130"
     }
    ],
    "output2": [
@@ -423,7 +423,7 @@
      "hts_kor_isnm": "Y0110",
      "bond_mnrt_prpr": "Y0198",
      "prdy_vrss_sign": "Call 지수",
-     "bond_mnrt_prdy_vrss": "205.4914",
+     "bond_mnrt_prdy_vrss": "205.5103",
      "bstp_nmix_prdy_ctrt": "2"
     },
     {
@@ -431,7 +431,7 @@
      "hts_kor_isnm": "Y0111",
      "bond_mnrt_prpr": "Y0199",
      "prdy_vrss_sign": "CD AAA 3개월(13주)",
-     "bond_mnrt_prdy_vrss": "220.0900",
+     "bond_mnrt_prdy_vrss": "220.1104",
      "bstp_nmix_prdy_ctrt": "2"
     },
     {
@@ -446,7 +446,7 @@
      "bcdt_code": "Y0105",
      "hts_kor_isnm": "Y0113",
      "bond_mnrt_prpr": "C P (91��)",
-     "prdy_vrss_sign": "3.8800",
+     "prdy_vrss_sign": "3.8900",
      "bond_mnrt_prdy_vrss": "2",
      "bstp_nmix_prdy_ctrt": "0.0100"
     },
@@ -454,50 +454,48 @@
      "bcdt_code": "Y0106",
      "hts_kor_isnm": "Y0114",
      "bond_mnrt_prpr": "�� (1��)",
-     "prdy_vrss_sign": "3.3050",
-     "bond_mnrt_prdy_vrss": "5",
-     "bstp_nmix_prdy_ctrt": "-0.0150",
-     "stck_bsop_date": "-0.45"
+     "prdy_vrss_sign": "3.3400",
+     "bond_mnrt_prdy_vrss": "2",
+     "bstp_nmix_prdy_ctrt": "0.0350",
+     "stck_bsop_date": "1.06"
     },
     {
      "bcdt_code": "Y0107",
      "hts_kor_isnm": "Y0115",
      "bond_mnrt_prpr": "����ä������",
-     "prdy_vrss_sign": "101.0000",
-     "bond_mnrt_prdy_vrss": "5",
-     "bstp_nmix_prdy_ctrt": "-0.0800",
-     "stck_bsop_date": "-0.08"
+     "prdy_vrss_sign": "101.0200",
+     "bond_mnrt_prdy_vrss": "2",
+     "bstp_nmix_prdy_ctrt": "0.0200"
     },
     {
      "bcdt_code": "Y0108",
      "hts_kor_isnm": "Y0116",
      "bond_mnrt_prpr": "����ä 20��",
-     "prdy_vrss_sign": "3.9390",
-     "bond_mnrt_prdy_vrss": "5",
-     "bstp_nmix_prdy_ctrt": "-0.0100",
-     "stck_bsop_date": "-0.25"
+     "prdy_vrss_sign": "3.9460",
+     "bond_mnrt_prdy_vrss": "2",
+     "bstp_nmix_prdy_ctrt": "0.0070"
     },
     {
      "bcdt_code": "Y0109",
      "hts_kor_isnm": "Y0117",
      "bond_mnrt_prpr": "����ä 30��",
-     "prdy_vrss_sign": "3.8870",
+     "prdy_vrss_sign": "3.8950",
      "bond_mnrt_prdy_vrss": "2",
-     "bstp_nmix_prdy_ctrt": "0.0010"
+     "bstp_nmix_prdy_ctrt": "0.0080"
     },
     {
      "bcdt_code": "Y0110",
      "hts_kor_isnm": "Y0198",
      "bond_mnrt_prpr": "Call ����",
-     "prdy_vrss_sign": "205.4914",
+     "prdy_vrss_sign": "205.5103",
      "bond_mnrt_prdy_vrss": "2",
-     "bstp_nmix_prdy_ctrt": "0.0190"
+     "bstp_nmix_prdy_ctrt": "0.0189"
     },
     {
      "bcdt_code": "Y0111",
      "hts_kor_isnm": "Y0199",
      "bond_mnrt_prpr": "CD AAA 3����(13��)",
-     "prdy_vrss_sign": "220.0900",
+     "prdy_vrss_sign": "220.1104",
      "bond_mnrt_prdy_vrss": "2",
      "bstp_nmix_prdy_ctrt": "0.0204"
     },
@@ -508,70 +506,70 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "bstp_nmix_prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0113",
      "hts_kor_isnm": "C P (91일)",
-     "bond_mnrt_prpr": "3.8800",
+     "bond_mnrt_prpr": "3.8900",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0100",
      "bstp_nmix_prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0114",
      "hts_kor_isnm": "콜 (1일)",
-     "bond_mnrt_prpr": "3.3050",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0150",
-     "bstp_nmix_prdy_ctrt": "-0.45",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "3.3400",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0350",
+     "bstp_nmix_prdy_ctrt": "1.06",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0115",
      "hts_kor_isnm": "종합채권지수",
-     "bond_mnrt_prpr": "101.0000",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0800",
-     "bstp_nmix_prdy_ctrt": "-0.08",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "101.0200",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "bstp_nmix_prdy_ctrt": "0.02",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0116",
      "hts_kor_isnm": "국고채 20년",
-     "bond_mnrt_prpr": "3.9390",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0100",
-     "bstp_nmix_prdy_ctrt": "-0.25",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prpr": "3.9460",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0070",
+     "bstp_nmix_prdy_ctrt": "0.18",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0117",
      "hts_kor_isnm": "국고채 30년",
-     "bond_mnrt_prpr": "3.8870",
+     "bond_mnrt_prpr": "3.8950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0010",
-     "bstp_nmix_prdy_ctrt": "0.03",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0080",
+     "bstp_nmix_prdy_ctrt": "0.21",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0198",
      "hts_kor_isnm": "Call 지수",
-     "bond_mnrt_prpr": "205.4914",
+     "bond_mnrt_prpr": "205.5103",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0190",
+     "bond_mnrt_prdy_vrss": "0.0189",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0199",
      "hts_kor_isnm": "CD AAA 3개월(13주)",
-     "bond_mnrt_prpr": "220.0900",
+     "bond_mnrt_prpr": "220.1104",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0204",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     }
    ]
   },
@@ -581,101 +579,101 @@
     {
      "bcdt_code": "Y0101",
      "hts_kor_isnm": "국고채 3년",
-     "bond_mnrt_prpr": "3.6740",
+     "bond_mnrt_prpr": "3.6930",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0290",
-     "prdy_ctrt": "0.80",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "prdy_ctrt": "0.52",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0102",
      "hts_kor_isnm": "회사채 무보증 3년AA-",
-     "bond_mnrt_prpr": "4.3340",
+     "bond_mnrt_prpr": "4.3540",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0220",
-     "prdy_ctrt": "0.51",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "prdy_ctrt": "0.46",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0103",
      "hts_kor_isnm": "회사채 3년 BBB-",
-     "bond_mnrt_prpr": "10.1710",
+     "bond_mnrt_prpr": "10.1880",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0240",
-     "prdy_ctrt": "0.24",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "prdy_ctrt": "0.17",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0104",
      "hts_kor_isnm": "국고채 1년",
-     "bond_mnrt_prpr": "3.6850",
+     "bond_mnrt_prpr": "3.6950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0120",
-     "prdy_ctrt": "0.33",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0105",
      "hts_kor_isnm": "국고채 5년",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7360",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0330",
-     "prdy_ctrt": "0.89",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0106",
      "hts_kor_isnm": "국고채 10년",
-     "bond_mnrt_prpr": "3.8410",
+     "bond_mnrt_prpr": "3.8600",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0380",
-     "prdy_ctrt": "1.00",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "prdy_ctrt": "0.49",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0107",
      "hts_kor_isnm": "국민주택1종 (5년)",
-     "bond_mnrt_prpr": "3.9420",
+     "bond_mnrt_prpr": "3.9560",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0260",
-     "prdy_ctrt": "0.66",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "prdy_ctrt": "0.36",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0108",
      "hts_kor_isnm": "한전채(3년)",
-     "bond_mnrt_prpr": "4.0700",
+     "bond_mnrt_prpr": "4.0850",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "prdy_ctrt": "0.49",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0150",
+     "prdy_ctrt": "0.37",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0109",
      "hts_kor_isnm": "통안증권(364일)",
-     "bond_mnrt_prpr": "3.6410",
+     "bond_mnrt_prpr": "3.6580",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0160",
-     "prdy_ctrt": "0.44",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "prdy_ctrt": "0.47",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0110",
      "hts_kor_isnm": "통안증권(2년)",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7400",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0210",
-     "prdy_ctrt": "0.57",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "prdy_ctrt": "0.38",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0111",
      "hts_kor_isnm": "산금채(1년)",
-     "bond_mnrt_prpr": "3.8990",
+     "bond_mnrt_prpr": "3.9150",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0160",
+     "prdy_ctrt": "0.41",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0112",
@@ -684,70 +682,70 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0113",
      "hts_kor_isnm": "C P (91일)",
-     "bond_mnrt_prpr": "3.8800",
+     "bond_mnrt_prpr": "3.8900",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0100",
      "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0114",
      "hts_kor_isnm": "콜 (1일)",
-     "bond_mnrt_prpr": "3.3050",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0150",
-     "prdy_ctrt": "-0.45",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "3.3400",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0350",
+     "prdy_ctrt": "1.06",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0115",
      "hts_kor_isnm": "종합채권지수",
-     "bond_mnrt_prpr": "101.0000",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0800",
-     "prdy_ctrt": "-0.08",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "101.0200",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "prdy_ctrt": "0.02",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0116",
      "hts_kor_isnm": "국고채 20년",
-     "bond_mnrt_prpr": "3.9390",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0100",
-     "prdy_ctrt": "-0.25",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prpr": "3.9460",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0070",
+     "prdy_ctrt": "0.18",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0117",
      "hts_kor_isnm": "국고채 30년",
-     "bond_mnrt_prpr": "3.8870",
+     "bond_mnrt_prpr": "3.8950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0010",
-     "prdy_ctrt": "0.03",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0080",
+     "prdy_ctrt": "0.21",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0198",
      "hts_kor_isnm": "Call 지수",
-     "bond_mnrt_prpr": "205.4914",
+     "bond_mnrt_prpr": "205.5103",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0190",
+     "bond_mnrt_prdy_vrss": "0.0189",
      "prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0199",
      "hts_kor_isnm": "CD AAA 3개월(13주)",
-     "bond_mnrt_prpr": "220.0900",
+     "bond_mnrt_prpr": "220.1104",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0204",
      "prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0201",
@@ -783,7 +781,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0205",
@@ -792,7 +790,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0206",
@@ -801,117 +799,117 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261126"
+     "stck_bsop_date": "20261127"
     },
     {
      "bcdt_code": "Y0207",
      "hts_kor_isnm": "일본 10년 국채수익률",
-     "bond_mnrt_prpr": "2.7090",
+     "bond_mnrt_prpr": "2.7100",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0050",
-     "prdy_ctrt": "0.18",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prdy_vrss": "0.0010",
+     "prdy_ctrt": "0.04",
+     "stck_bsop_date": "20261130"
     }
    ],
    "output2": [
     {
      "bcdt_code": "Y0101",
      "hts_kor_isnm": "국고채 3년",
-     "bond_mnrt_prpr": "3.6740",
+     "bond_mnrt_prpr": "3.6930",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0290",
-     "bstp_nmix_prdy_ctrt": "0.80",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "bstp_nmix_prdy_ctrt": "0.52",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0102",
      "hts_kor_isnm": "회사채 무보증 3년AA-",
-     "bond_mnrt_prpr": "4.3340",
+     "bond_mnrt_prpr": "4.3540",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0220",
-     "bstp_nmix_prdy_ctrt": "0.51",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "bstp_nmix_prdy_ctrt": "0.46",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0103",
      "hts_kor_isnm": "회사채 3년 BBB-",
-     "bond_mnrt_prpr": "10.1710",
+     "bond_mnrt_prpr": "10.1880",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0240",
-     "bstp_nmix_prdy_ctrt": "0.24",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "bstp_nmix_prdy_ctrt": "0.17",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0104",
      "hts_kor_isnm": "국고채 1년",
-     "bond_mnrt_prpr": "3.6850",
+     "bond_mnrt_prpr": "3.6950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0120",
-     "bstp_nmix_prdy_ctrt": "0.33",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "bstp_nmix_prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0105",
      "hts_kor_isnm": "국고채 5년",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7360",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0330",
-     "bstp_nmix_prdy_ctrt": "0.89",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0100",
+     "bstp_nmix_prdy_ctrt": "0.27",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0106",
      "hts_kor_isnm": "국고채 10년",
-     "bond_mnrt_prpr": "3.8410",
+     "bond_mnrt_prpr": "3.8600",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0380",
-     "bstp_nmix_prdy_ctrt": "1.00",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0190",
+     "bstp_nmix_prdy_ctrt": "0.49",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0107",
      "hts_kor_isnm": "국민주택1종 (5년)",
-     "bond_mnrt_prpr": "3.9420",
+     "bond_mnrt_prpr": "3.9560",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0260",
-     "bstp_nmix_prdy_ctrt": "0.66",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "bstp_nmix_prdy_ctrt": "0.36",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0108",
      "hts_kor_isnm": "한전채(3년)",
-     "bond_mnrt_prpr": "4.0700",
+     "bond_mnrt_prpr": "4.0850",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "bstp_nmix_prdy_ctrt": "0.49",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0150",
+     "bstp_nmix_prdy_ctrt": "0.37",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0109",
      "hts_kor_isnm": "통안증권(364일)",
-     "bond_mnrt_prpr": "3.6410",
+     "bond_mnrt_prpr": "3.6580",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0160",
-     "bstp_nmix_prdy_ctrt": "0.44",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0170",
+     "bstp_nmix_prdy_ctrt": "0.47",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0110",
      "hts_kor_isnm": "통안증권(2년)",
-     "bond_mnrt_prpr": "3.7260",
+     "bond_mnrt_prpr": "3.7400",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0210",
-     "bstp_nmix_prdy_ctrt": "0.57",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0140",
+     "bstp_nmix_prdy_ctrt": "0.38",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0111",
      "hts_kor_isnm": "산금채(1년)",
-     "bond_mnrt_prpr": "3.8990",
+     "bond_mnrt_prpr": "3.9150",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "bstp_nmix_prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0160",
+     "bstp_nmix_prdy_ctrt": "0.41",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0112",
@@ -920,70 +918,70 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "bstp_nmix_prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0113",
      "hts_kor_isnm": "C P (91일)",
-     "bond_mnrt_prpr": "3.8800",
+     "bond_mnrt_prpr": "3.8900",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0100",
      "bstp_nmix_prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0114",
      "hts_kor_isnm": "콜 (1일)",
-     "bond_mnrt_prpr": "3.3050",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0150",
-     "bstp_nmix_prdy_ctrt": "-0.45",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "3.3400",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0350",
+     "bstp_nmix_prdy_ctrt": "1.06",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0115",
      "hts_kor_isnm": "종합채권지수",
-     "bond_mnrt_prpr": "101.0000",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0800",
-     "bstp_nmix_prdy_ctrt": "-0.08",
-     "stck_bsop_date": "20261127"
+     "bond_mnrt_prpr": "101.0200",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0200",
+     "bstp_nmix_prdy_ctrt": "0.02",
+     "stck_bsop_date": "20261130"
     },
     {
      "bcdt_code": "Y0116",
      "hts_kor_isnm": "국고채 20년",
-     "bond_mnrt_prpr": "3.9390",
-     "prdy_vrss_sign": "5",
-     "bond_mnrt_prdy_vrss": "-0.0100",
-     "bstp_nmix_prdy_ctrt": "-0.25",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prpr": "3.9460",
+     "prdy_vrss_sign": "2",
+     "bond_mnrt_prdy_vrss": "0.0070",
+     "bstp_nmix_prdy_ctrt": "0.18",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0117",
      "hts_kor_isnm": "국고채 30년",
-     "bond_mnrt_prpr": "3.8870",
+     "bond_mnrt_prpr": "3.8950",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0010",
-     "bstp_nmix_prdy_ctrt": "0.03",
-     "stck_bsop_date": "20261130"
+     "bond_mnrt_prdy_vrss": "0.0080",
+     "bstp_nmix_prdy_ctrt": "0.21",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0198",
      "hts_kor_isnm": "Call 지수",
-     "bond_mnrt_prpr": "205.4914",
+     "bond_mnrt_prpr": "205.5103",
      "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0190",
+     "bond_mnrt_prdy_vrss": "0.0189",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0199",
      "hts_kor_isnm": "CD AAA 3개월(13주)",
-     "bond_mnrt_prpr": "220.0900",
+     "bond_mnrt_prpr": "220.1104",
      "prdy_vrss_sign": "2",
      "bond_mnrt_prdy_vrss": "0.0204",
      "bstp_nmix_prdy_ctrt": "0.01",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     }
    ]
   }
