@@ -1,1 +1,1 @@
-2026-11-07 test run
+2026-12-03 refetch after US close (overnight run was intraday)
