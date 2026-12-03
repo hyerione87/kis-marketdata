@@ -36,8 +36,15 @@ jobs:
           if [ -n "${{ github.event.inputs.backfill_from }}" ]; then
             echo "backfill run"; exit 0
           fi
-          if grep -q "\"run_at_kst\": \"$today" data/kis_status.json 2>/dev/null; then
-            echo "already fetched $today"; echo "skip=1" >> "$GITHUB_OUTPUT"
+          hour=$(TZ=Asia/Seoul date +%H)
+          # 예약 실행이 몇 시간씩 밀려 새벽(미국장 중)에 도는 일이 있어, 예약 실행은 06~10시(KST)에만 수집
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 6 ] || [ "$hour" -ge 10 ]; }; then
+            echo "schedule fired at ${hour}h KST (delayed) - skip"; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # 오늘 06시(미국장 마감) 이후에 이미 받았으면 건너뜀. 06시 전 수집분은 장중 값이라 다시 받음
+          last=$(grep -o '"run_at_kst": "[^"]*' data/kis_status.json 2>/dev/null | cut -d'"' -f4)
+          if [ "${last:0:10}" = "$today" ] && [ "${last:11:2}" -ge 6 ] 2>/dev/null; then
+            echo "already fetched after 06:00 today ($last)"; echo "skip=1" >> "$GITHUB_OUTPUT"
           fi
       - name: Fetch KIS quotes
         if: steps.guard.outputs.skip != '1'
