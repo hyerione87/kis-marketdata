@@ -1,5 +1,5 @@
 {
- "run_at_kst": "2026-12-03T01:52:06+09:00",
+ "run_at_kst": "2026-12-03T09:18:54+09:00",
  "by_div_cls": {
   "0": {
    "msg": "정상처리 되었습니다.",
@@ -384,10 +384,10 @@
      "bcdt_code": "Y0204",
      "hts_kor_isnm": "미국 연방기금금리(콜)",
      "bond_mnrt_prpr": "3.8900",
-     "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "prdy_vrss_sign": "3",
+     "bond_mnrt_prdy_vrss": "0.0000",
+     "prdy_ctrt": "0.00",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0205",
@@ -396,7 +396,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0206",
@@ -405,7 +405,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0207",
@@ -781,10 +781,10 @@
      "bcdt_code": "Y0204",
      "hts_kor_isnm": "미국 연방기금금리(콜)",
      "bond_mnrt_prpr": "3.8900",
-     "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0100",
-     "prdy_ctrt": "0.26",
-     "stck_bsop_date": "20261130"
+     "prdy_vrss_sign": "3",
+     "bond_mnrt_prdy_vrss": "0.0000",
+     "prdy_ctrt": "0.00",
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0205",
@@ -793,7 +793,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0206",
@@ -802,7 +802,7 @@
      "prdy_vrss_sign": "3",
      "bond_mnrt_prdy_vrss": "0.0000",
      "prdy_ctrt": "0.00",
-     "stck_bsop_date": "20261130"
+     "stck_bsop_date": "20261201"
     },
     {
      "bcdt_code": "Y0207",
