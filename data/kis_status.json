@@ -1,5 +1,5 @@
 {
- "run_at_kst": "2026-12-25T06:31:45+09:00",
+ "run_at_kst": "2026-12-28T06:31:50+09:00",
  "status": {
   "SPX": {
    "ok": true,
@@ -77,12 +77,12 @@
    "ok": true,
    "code": "JP#NI225",
    "mkt": "N",
-   "rows": 100,
+   "rows": 99,
    "latest": {
-    "date": "2026-12-24",
-    "close": 60615.39,
-    "chg": 418.76,
-    "chg_pct": 0.7
+    "date": "2026-12-25",
+    "close": 60245.04,
+    "chg": -370.35,
+    "chg_pct": -0.61
    }
   },
   "SSEC": {
@@ -91,10 +91,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 3583.72,
-    "chg": 5.09,
-    "chg_pct": 0.14
+    "date": "2026-12-25",
+    "close": 3557.74,
+    "chg": -25.98,
+    "chg_pct": -0.72
    }
   },
   "CSI300": {
@@ -103,10 +103,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 3929.5,
-    "chg": 0.05,
-    "chg_pct": 0.0
+    "date": "2026-12-25",
+    "close": 3902.84,
+    "chg": -26.66,
+    "chg_pct": -0.68
    }
   },
   "HSI": {
@@ -163,10 +163,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 1571.11,
-    "chg": -34.48,
-    "chg_pct": -2.15
+    "date": "2026-12-25",
+    "close": 1573.14,
+    "chg": 2.03,
+    "chg_pct": 0.13
    }
   },
   "SX5E": {
@@ -223,10 +223,10 @@
    "mkt": "X",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 1334.1,
-    "chg": -2.9,
-    "chg_pct": -0.22
+    "date": "2026-12-25",
+    "close": 1337.0,
+    "chg": 2.9,
+    "chg_pct": 0.22
    }
   },
   "USDKRW_KFTC": {
@@ -235,10 +235,10 @@
    "mkt": "X",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 1334.1,
-    "chg": -2.9,
-    "chg_pct": -0.22
+    "date": "2026-12-25",
+    "close": 1337.0,
+    "chg": 2.9,
+    "chg_pct": 0.22
    }
   },
   "JPYKRW": {
@@ -247,10 +247,10 @@
    "mkt": "X",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 823.58,
-    "chg": -3.82,
-    "chg_pct": -0.46
+    "date": "2026-12-26",
+    "close": 823.57,
+    "chg": -0.01,
+    "chg_pct": -0.0
    }
   },
   "USDJPY": {
@@ -259,8 +259,8 @@
    "mkt": "X",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 161.88,
+    "date": "2026-12-26",
+    "close": 161.86,
     "chg": -0.02,
     "chg_pct": -0.01
    }
@@ -271,10 +271,10 @@
    "mkt": "X",
    "rows": 100,
    "latest": {
-    "date": "2026-12-24",
-    "close": 1.0709,
-    "chg": 0.0045,
-    "chg_pct": 0.42
+    "date": "2026-12-26",
+    "close": 1.073,
+    "chg": 0.0021,
+    "chg_pct": 0.2
    }
   },
   "USDCNY": {
@@ -329,7 +329,7 @@
    "ok": true,
    "code": "Y0204",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-22",
     "close": 4.14,
@@ -341,19 +341,19 @@
    "ok": true,
    "code": "Y0207",
    "mkt": "I",
-   "rows": 100,
+   "rows": 98,
    "latest": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "close": 2.774,
-    "chg": 0.02,
-    "chg_pct": 0.73
+    "chg": 0.0,
+    "chg_pct": 0.0
    }
   },
   "KRCALL": {
    "ok": true,
    "code": "Y0114",
    "mkt": "I",
-   "rows": 100,
+   "rows": 98,
    "latest": {
     "date": "2026-12-23",
     "close": 3.277,
@@ -377,7 +377,7 @@
    "ok": true,
    "code": "Y0113",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.87,
@@ -389,7 +389,7 @@
    "ok": true,
    "code": "Y0104",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.652,
@@ -401,7 +401,7 @@
    "ok": true,
    "code": "Y0101",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.456,
@@ -413,7 +413,7 @@
    "ok": true,
    "code": "Y0105",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.543,
@@ -425,7 +425,7 @@
    "ok": true,
    "code": "Y0106",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.642,
@@ -437,7 +437,7 @@
    "ok": true,
    "code": "Y0116",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.87,
@@ -449,7 +449,7 @@
    "ok": true,
    "code": "Y0117",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 3.853,
@@ -461,7 +461,7 @@
    "ok": true,
    "code": "Y0102",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 4.143,
@@ -473,7 +473,7 @@
    "ok": true,
    "code": "Y0103",
    "mkt": "I",
-   "rows": 100,
+   "rows": 99,
    "latest": {
     "date": "2026-12-24",
     "close": 9.972,
@@ -499,10 +499,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 3618.6,
-    "chg": 11.3,
-    "chg_pct": 0.31
+    "date": "2026-12-24",
+    "close": 3646.7,
+    "chg": 28.1,
+    "chg_pct": 0.78
    }
   },
   "SILVER": {
@@ -511,10 +511,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 41.81,
-    "chg": 0.46,
-    "chg_pct": 1.11
+    "date": "2026-12-24",
+    "close": 42.75,
+    "chg": 0.94,
+    "chg_pct": 2.25
    }
   },
   "WTI": {
@@ -523,10 +523,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 81.29,
-    "chg": -3.05,
-    "chg_pct": -3.62
+    "date": "2026-12-24",
+    "close": 80.93,
+    "chg": -0.36,
+    "chg_pct": -0.44
    }
   },
   "BRENT": {
@@ -535,10 +535,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 88.45,
-    "chg": -5.45,
-    "chg_pct": -5.8
+    "date": "2026-12-24",
+    "close": 88.22,
+    "chg": -0.23,
+    "chg_pct": -0.26
    }
   },
   "DUBAI": {
@@ -547,10 +547,10 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 84.51,
-    "chg": 0.3,
-    "chg_pct": 0.36
+    "date": "2026-12-24",
+    "close": 81.8,
+    "chg": -2.71,
+    "chg_pct": -3.21
    }
   },
   "COPPER": {
@@ -559,46 +559,46 @@
    "mkt": "N",
    "rows": 100,
    "latest": {
-    "date": "2026-12-23",
-    "close": 11843.0,
-    "chg": -15.0,
-    "chg_pct": -0.13
+    "date": "2026-12-24",
+    "close": 11946.0,
+    "chg": 103.0,
+    "chg_pct": 0.87
    }
   },
   "KOSPI": {
    "ok": true,
    "code": "0001",
-   "rows": 107,
+   "rows": 106,
    "msg": "정상처리 되었습니다.",
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "close": 5246.43,
-    "chg": 22.99,
-    "chg_pct": 0.44
+    "chg": 0.0,
+    "chg_pct": 0.0
    }
   },
   "KOSDAQ": {
    "ok": true,
    "code": "1001",
-   "rows": 107,
+   "rows": 106,
    "msg": "정상처리 되었습니다.",
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "close": 737.23,
-    "chg": -3.3,
-    "chg_pct": -0.45
+    "chg": 0.0,
+    "chg_pct": 0.0
    }
   },
   "KOSPI200": {
    "ok": true,
    "code": "2001",
-   "rows": 107,
+   "rows": 106,
    "msg": "정상처리 되었습니다.",
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "close": 803.61,
-    "chg": 5.05,
-    "chg_pct": 0.63
+    "chg": 0.0,
+    "chg_pct": 0.0
    }
   }
  }

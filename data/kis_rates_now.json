@@ -1,5 +1,5 @@
 {
- "run_at_kst": "2026-12-25T06:31:45+09:00",
+ "run_at_kst": "2026-12-28T06:31:50+09:00",
  "by_div_cls": {
   "0": {
    "msg": "정상처리 되었습니다.",
@@ -411,10 +411,10 @@
      "bcdt_code": "Y0207",
      "hts_kor_isnm": "일본 10년 국채수익률",
      "bond_mnrt_prpr": "2.7740",
-     "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "prdy_ctrt": "0.73",
-     "stck_bsop_date": "20261223"
+     "prdy_vrss_sign": "3",
+     "bond_mnrt_prdy_vrss": "0.0000",
+     "prdy_ctrt": "0.00",
+     "stck_bsop_date": "20261224"
     }
    ],
    "output2": [
@@ -809,10 +809,10 @@
      "bcdt_code": "Y0207",
      "hts_kor_isnm": "일본 10년 국채수익률",
      "bond_mnrt_prpr": "2.7740",
-     "prdy_vrss_sign": "2",
-     "bond_mnrt_prdy_vrss": "0.0200",
-     "prdy_ctrt": "0.73",
-     "stck_bsop_date": "20261223"
+     "prdy_vrss_sign": "3",
+     "bond_mnrt_prdy_vrss": "0.0000",
+     "prdy_ctrt": "0.00",
+     "stck_bsop_date": "20261224"
     }
    ],
    "output2": [
